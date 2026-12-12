@@ -487,6 +487,52 @@
       "sha256": "7bd866a8e0376530e0d39f05050123074c18c6333b9082410a4aaaeb323696a1"
     }
   ],
+  "jellypaws-love-lies-and-scandals": [
+    {
+      "file": "jellypaws-love-lies-and-scandals/01-40a39dfd0f51.webp",
+      "source": "QQ - jellypaws - 爱、谎言与丑闻_01.png",
+      "sha256": "40a39dfd0f51955838bbfd1617a63771f5b959f8574a077c5c735b69e48f47cd"
+    },
+    {
+      "file": "jellypaws-love-lies-and-scandals/02-450cfa9baf90.webp",
+      "source": "QQ - jellypaws - 爱、谎言与丑闻_02.png",
+      "sha256": "450cfa9baf907cc42eeed517aa50cc4fbf5ea075e01b1e264e16d2164013c281"
+    },
+    {
+      "file": "jellypaws-love-lies-and-scandals/03-e9ad2e7c918c.webp",
+      "source": "QQ - jellypaws - 爱、谎言与丑闻_03.png",
+      "sha256": "e9ad2e7c918c079b8ab02f5db3fd557d67c4b513717ffc4326e35b193c3a55c3"
+    }
+  ],
+  "jellypaws-outbreak": [
+    {
+      "file": "jellypaws-outbreak/01-ff0fc9ed90b9.webp",
+      "source": "QQ - JellyPaws - 丧尸爆发_01.png",
+      "sha256": "ff0fc9ed90b91bae1ba5494503f8985fb32149e2339dfa8af075880d57fea76d"
+    },
+    {
+      "file": "jellypaws-outbreak/02-acd01a36b17d.webp",
+      "source": "QQ - JellyPaws - 丧尸爆发_02.png",
+      "sha256": "acd01a36b17d4fbf41e2d515386eb7730afe3bc0f216ef3726f5d27091b59445"
+    },
+    {
+      "file": "jellypaws-outbreak/03-843bb2622a5c.webp",
+      "source": "QQ - JellyPaws - 丧尸爆发_03.png",
+      "sha256": "843bb2622a5c66730839bd3428f65e9a754c46edbb8ccd01fc172c05cc4abc86"
+    }
+  ],
+  "jellypaws-realistic-school": [
+    {
+      "file": "jellypaws-realistic-school/01-15994c4c4556.webp",
+      "source": "QQ - JellyPaws - 真实学校_01.png",
+      "sha256": "15994c4c45567f8924d43187a72c3d8d4e438321ffe5480042e3c46008eaa488"
+    },
+    {
+      "file": "jellypaws-realistic-school/02-d5ee55ad3816.webp",
+      "source": "QQ - JellyPaws - 真实学校_02.png",
+      "sha256": "d5ee55ad3816920a8c0f40fe327408caf219048f5fef0bb1d00c470184594f09"
+    }
+  ],
   "khlas-khlas-males-interactions": [
     {
       "file": "khlas-khlas-males-interactions/01-0b062b9e6054.webp",
