@@ -543,6 +543,18 @@
       "sha256": "2647ae4280d0f2cf8e2d19883d47f36a03a228ad9f899982f1977a3ae223332a"
     }
   ],
+  "jellypaws-jellypaws-hub": [
+    {
+      "file": "jellypaws-jellypaws-hub/01-7ba77c473b78.webp",
+      "source": "QQ - JellyPaws - 手机启动器_01.png",
+      "sha256": "7ba77c473b785f346eca19df5d73593d5be36f57040885861b697ed7fc53353a"
+    },
+    {
+      "file": "jellypaws-jellypaws-hub/02-7afa4b90ae16.webp",
+      "source": "QQ - JellyPaws - 手机启动器_02.png",
+      "sha256": "7afa4b90ae16c0f894e1ec240f7efa0683724f2be7fe5051f94a1b8e98e7fbd8"
+    }
+  ],
   "jellypaws-love-lies-and-scandals": [
     {
       "file": "jellypaws-love-lies-and-scandals/01-40a39dfd0f51.webp",
